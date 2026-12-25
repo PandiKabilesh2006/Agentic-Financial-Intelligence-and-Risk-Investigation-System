@@ -18,7 +18,8 @@ dist/
 .env.local
 
 # Data & Large Artifacts
-data/raw/
+data/raw/*
+!data/raw/documents/
 data/processed/
 artifacts/
 *.db
