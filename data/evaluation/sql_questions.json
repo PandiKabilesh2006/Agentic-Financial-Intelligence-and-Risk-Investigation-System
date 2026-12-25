@@ -1,0 +1,10 @@
+[
+  {"question": "Which sellers have the highest order revenue?", "expected_tables": ["order_items"]},
+  {"question": "What is the order status breakdown for seller 81783131d2a97c8d44d406a4be81b5d9?", "expected_tables": ["orders", "order_items"]},
+  {"question": "Which sellers have the most canceled or unavailable orders?", "expected_tables": ["orders", "order_items"]},
+  {"question": "What is the average payment value and installments by payment_type?", "expected_tables": ["order_payments"]},
+  {"question": "How many orders are in each order_status?", "expected_tables": ["orders"]},
+  {"question": "Which sellers have the highest sales?", "expected_tables": ["order_items"]},
+  {"question": "What is the order status count for seller 855668e0971d4dfd7bef1b6a4133b41b?", "expected_tables": ["orders", "order_items"]},
+  {"question": "Show top sellers by total_orders and revenue.", "expected_tables": ["order_items"]}
+]

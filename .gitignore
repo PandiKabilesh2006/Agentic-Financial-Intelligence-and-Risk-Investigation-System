@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Environment & Secrets
+.env
+.env.local
+
+# Data & Large Artifacts
+data/raw/
+data/processed/
+artifacts/
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+*.pkl
+*.joblib
+*.faiss
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Logs & OS
+logs/
+*.log
+.DS_Store
+Thumbs.db

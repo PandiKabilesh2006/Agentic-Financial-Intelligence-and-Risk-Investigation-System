@@ -1,0 +1,15 @@
+chunking:
+  chunk_size: 450
+  chunk_overlap: 75
+  strategy: "recursive_word"
+
+retrieval:
+  dense_top_k: 10
+  bm25_top_k: 10
+  hybrid_top_k: 10
+  final_top_k: 5
+  rrf_k: 60
+  dense_weight: 0.30
+  bm25_weight: 0.70
+  use_reranker: false
+  use_query_rewriter: true

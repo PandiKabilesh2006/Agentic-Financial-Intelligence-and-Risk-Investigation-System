@@ -1,0 +1,21 @@
+project:
+  name: "Agentic Financial Intelligence & Risk Investigation System"
+  version: "0.1.0"
+
+paths:
+  raw_ieee_dir: "data/raw/ieee_cis"
+  raw_olist_dir: "data/raw/olist"
+  raw_docs_dir: "data/raw/documents"
+  processed_docs_dir: "data/processed/documents"
+  processed_data_dir: "data/processed/datasets"
+  sqlite_db_path: "data/processed/datasets/olist.db"
+  vector_store_dir: "artifacts/vector_store"
+  model_artifact_path: "artifacts/models/ieee_fraud_lgbm.joblib"
+  graph_path: "artifacts/graph/olist_kg.graphml"
+  eval_data_dir: "data/evaluation"
+  eval_results_dir: "artifacts/evaluation_results"
+
+database:
+  read_only: true
+  timeout_seconds: 5.0
+  max_rows: 100

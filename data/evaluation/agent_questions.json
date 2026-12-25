@@ -1,0 +1,43 @@
+[
+  {
+    "question": "Why has the fraud risk associated with seller 81783131d2a97c8d44d406a4be81b5d9 increased recently? Identify suspicious patterns.",
+    "expected_tools": ["document_search", "merchant_analytics", "graph_search"],
+    "expected_abstained": false
+  },
+  {
+    "question": "Investigate seller 855668e0971d4dfd7bef1b6a4133b41b for recent suspicious order and review patterns.",
+    "expected_tools": ["document_search", "merchant_analytics", "graph_search"],
+    "expected_abstained": false
+  },
+  {
+    "question": "Which sellers have the highest order revenue?",
+    "expected_tools": ["sql_tool"],
+    "expected_abstained": false
+  },
+  {
+    "question": "Explain what friendly fraud and chargeback representment mean.",
+    "expected_tools": ["document_search"],
+    "expected_abstained": false
+  },
+  {
+    "question": "What is the IEEE-CIS fraud rate by ProductCD and DeviceType?",
+    "expected_tools": ["transaction_analytics", "document_search"],
+    "expected_abstained": false
+  },
+  {
+    "question": "Predict fraud probability for this transaction.",
+    "transaction_payload": {"TransactionAmt": 850.0, "ProductCD": "C", "card4": "visa", "card6": "credit", "P_emaildomain": "protonmail.com", "R_emaildomain": "protonmail.com", "C1": 12, "C2": 10, "D1": 1, "DeviceType": "mobile", "id_12": "NotFound", "id_15": "New"},
+    "expected_tools": ["fraud_prediction", "document_search"],
+    "expected_abstained": false
+  },
+  {
+    "question": "What is PayPal's confidential internal Q4 2026 merchant underwriting threshold?",
+    "expected_tools": ["document_search"],
+    "expected_abstained": true
+  },
+  {
+    "question": "What is the weather forecast in Tokyo tomorrow?",
+    "expected_tools": ["document_search"],
+    "expected_abstained": true
+  }
+]

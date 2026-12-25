@@ -1,0 +1,5 @@
+evaluation:
+  k_values: [1, 3, 5]
+  sql_timeout_seconds: 5.0
+  max_agent_steps: 8
+  save_reports: true
